@@ -1,5 +1,6 @@
-/.idea
-
-java-dsa-visualization.iml
-
-/out
+ *.class
+*.log
+out/
+target/
+.idea/
+.vscode/
